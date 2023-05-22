@@ -6,7 +6,7 @@ Before we get started please ensure all of the following requirements are met
 
 **If all the above are fulfilled but you are still facing errors read the following:**
 
-## There are 2 types of errors
+## There are 3 types of errors
 ### Local Errors
 
 These errors are related to the code, some examples include `keyboard interrupt`, `stream` or `cannot send empty message`. If these errors appear, please contact me.
