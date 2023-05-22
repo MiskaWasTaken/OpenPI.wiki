@@ -6,16 +6,16 @@ Before we get started please ensure all of the following requirements are met
 
 **If all the above are fulfilled but you are still facing errors read the following:**
 
-### There are 2 types of errors
-## Local Errors
+## There are 2 types of errors
+### Local Errors
 
 These errors are related to the code, some examples include `keyboard interrupt`, `stream` or `cannot send empty message`. If these errors appear, please contact me.
 
-## Cloud Errors
+### Cloud Errors
 
 These errors are results of downtime or maintenance of OpenAI's or Wolfram|Alpha's platform/API. I cannot handle these from my side. Regardless, please contact me
 
-## Specific Errors
+### Specific Errors
 
 - Syntax error: Problem with code | solution: contact me
 - Cannot send empty message: OpenAI API key is wrong | solution: replace with valid API key
